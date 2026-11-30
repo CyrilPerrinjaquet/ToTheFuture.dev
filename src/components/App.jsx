@@ -6,7 +6,7 @@ function App() {
     <div className="ml-4 smartphones:mt-5">
       <Header />
       <p className="dark:text-white text-black mb-2">
-        Welcome to my `website's` terminal!
+        Welcome to my website's terminal!
       </p>
       <p className="dark:text-white text-black mb-5">
         Feel free to contact me, for more information type{" "}
