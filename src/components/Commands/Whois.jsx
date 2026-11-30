@@ -3,24 +3,21 @@ export default function Whois() {
     <div className="dark:text-white text-black">
       Hello there!
       <p className="mt-2">
-        I am Cyril, front-end/back-end apprentice at a company based in
-        Switzerland.
+        I am Cyril, full-stack software developer (Web & Mobile) from Switzerland.
       </p>
       <p>
         Started coding at age of 15 since the beginning of my apprenticeship,
         and never stopped since then!
       </p>
       <p className="mt-3">
-        Currently working on the website of my company + learning JS/React on
-        behalf and making fun projects like this one :)
+        Currently looking for a job in the development world.
       </p>
       <p>
         {`Don't`} hesitate to reach me on linkedin, using the{" "}
         <span className="dark:text-green-dark-mode text-green-light-mode">
           `socials`
         </span>{" "}
-        command, {`I'll`} be happy to answer your
-        question/thoughts!
+        command, {`I'll`} be happy to answer you!
       </p>
     </div>
   );
